@@ -1,0 +1,20 @@
+{
+    "$jsonSchema":{
+     "bsonType":"object",
+     "required":["_id","__v","appId","createdAt","diagnosis","notes","petId","symptoms","treatment","updatedAt","vetId","visitDate"],
+     "properties":{
+      "_id":{"bsonType":"objectId"},
+      "__v":{"bsonType":"int"},
+      "appId":{"bsonType":"null"},
+      "createdAt":{"bsonType":"date"},
+      "diagnosis":{"bsonType":"string"},
+      "notes":{"bsonType":"string"},
+      "petId":{"bsonType":"int"},
+      "symptoms":{"bsonType":"string"},
+      "treatment":{"bsonType":"string"},
+      "updatedAt":{"bsonType":"date"},
+      "vetId":{"bsonType":"int"},
+      "visitDate":{"bsonType":"date"}
+     }
+    }
+   }
